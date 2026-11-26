@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FABÍOLA K"BELOS | Beleza e Cuidados com os Cabelos</title>
+  <meta name="description" content="Conheça os serviços da FABÍOLA K&quot;BELOS. Cuidados capilares, beleza e atendimento personalizado. Entre em contato pelo WhatsApp e agende seu horário." />
+  <meta name="theme-color" content="#702D49" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="FABÍOLA K&quot;BELOS" />
+  <meta property="og:title" content="FABÍOLA K&quot;BELOS | Beleza e Cuidados com os Cabelos" />
+  <meta property="og:description" content="Cuidados capilares, beleza e atendimento personalizado. Agende seu horário pelo WhatsApp." />
+  <meta property="og:image" content="assets/img/fabiola-hero-foto.webp" /><!-- trocar por URL absoluta após publicar o domínio -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    /* js: animações simples | fx: efeitos avançados (GSAP, Motion, Three.js). Use ?fx=0 para desligar. */
+    (function (d) {
+      var h = d.documentElement; h.classList.add('js');
+      var off = /[?&]fx=0/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (off) return;
+      h.classList.add('fx');
+      setTimeout(function () { if (!window.__fxReady) { h.classList.remove('fx'); window.startReveal && window.startReveal(); } }, 3000);
+    })(document);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "FABÍOLA K\"BELOS",
+    "description": "Cuidados capilares, beleza e atendimento personalizado.",
+    "slogan": "Beleza, cuidado e atenção em cada detalhe.",
+    "image": "assets/img/fabiola-hero-foto.webp",
+    "telephone": "+55 84 99405-3317",
+    "sameAs": ["https://www.instagram.com/fabiolakbelos/"],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "51", "bestRating": "5" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Manoel Monteiro Filho, 200 — Passagem de Areia",
+      "addressLocality": "Parnamirim",
+      "addressRegion": "RN",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Fabiola K'belos — Espaço da Beleza — início">
+        <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo__text"><span class="logo__name">Fabiola K'belos</span><span class="logo__tag">Espaço da Beleza</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#resultados" class="nav__link">Resultados</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta-mobile" data-wa="main" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Agendar horário
+        </a>
+        <p class="nav__note">Seu momento de cuidado começa aqui.</p>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header__cta" data-wa="main" target="_blank" rel="noopener">Agendar horário</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">Cabeleireira · Cuidados capilares</p>
+          <h1 class="hero__title reveal">Seu momento de beleza <em>começa aqui.</em></h1>
+          <p class="hero__text reveal">Realce sua beleza através de cuidados personalizados para seus cabelos. Um atendimento pensado para valorizar seu estilo, respeitar a saúde dos fios e fazer você se sentir ainda mais confiante.</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary btn--lg" data-wa="main" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Agende seu horário pelo WhatsApp
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#servicos">Conheça meus serviços</a>
+          </div>
+          <p class="hero__note reveal"><span class="line" aria-hidden="true"></span>Seu momento de cuidado começa aqui.</p>
+        </div>
+
+        <div class="hero__media reveal" data-depth>
+          <!-- Camada de fundo do arco (degradê + emblema da marca) -->
+          <div class="hero__arch" aria-hidden="true">
+            <span class="hero__glow"></span>
+            <svg class="hero__watermark"><use href="#logo-mark"/></svg>
+          </div>
+          <!-- FOTO HERO recortada (fundo transparente) — assets/img/fabiola-hero-recorte.webp -->
+          <div class="hero__stage">
+            <img class="hero__figure" src="assets/img/fabiola-hero-recorte.webp" width="1080" height="960"
+                 alt="Fabíola, cabeleireira, sorrindo com um secador e uma prancha nas mãos"
+                 fetchpriority="high" />
+          </div>
+          <span class="hero__ornament" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal" data-depth>
+          <!-- FOTO DA FABÍOLA (com fundo original) — assets/img/fabiola-sobre.webp -->
+          <div class="about__frame">
+            <img class="about__photo" src="assets/img/fabiola-sobre.webp" width="560" height="840" loading="lazy"
+                 alt="Retrato da cabeleireira Fabíola" />
+          </div>
+          <!-- Destaque: nota no Google (atualize junto com a seção de depoimentos) -->
+          <a class="about__rating" href="#depoimentos">
+            <span class="about__rating-score">5,0</span>
+            <span class="about__rating-info">
+              <span class="about__rating-stars" aria-hidden="true">★★★★★</span>
+              <span>51 avaliações no Google</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow reveal">Sobre mim</p>
+          <h2 class="section-title reveal">Muito além dos cabelos, um cuidado especial <em>com você.</em></h2>
+          <div class="about__text reveal">
+            <p class="lead">Olá! Sou Fabíola, cabeleireira apaixonada pelo universo da beleza e pelo cuidado com os cabelos.</p>
+            <p>Acredito que cada mulher possui sua própria beleza e que cada cabelo merece atenção individualizada.</p>
+            <p>Meu propósito é proporcionar uma experiência acolhedora, com dedicação em cada detalhe, buscando valorizar sua autoestima e entregar resultados que combinem com seu estilo e personalidade.</p>
+            <p>Será um prazer fazer parte dos seus momentos de cuidado!</p>
+          </div>
+          <a class="btn btn--primary reveal" data-wa="main" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Vamos conversar pelo WhatsApp?
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Serviços</p>
+          <h2 class="section-title">Tudo o que seus cabelos precisam para receber <em>mais cuidado.</em></h2>
+          <p class="section-sub">Conheça os serviços disponíveis e encontre o cuidado ideal para valorizar seus fios e renovar seu visual.</p>
+        </header>
+
+        <div class="services__grid">
+          <!-- Para trocar fotos: substitua o src de cada <img>. -->
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/img/resultado-corte-curto.webp" width="494" height="825" loading="lazy" alt="Corte curto com luzes feito pela Fabíola" />
+              <span class="service-card__num">01</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Corte feminino</h3>
+              <p>Cortes pensados para valorizar seu rosto, estilo e personalidade.</p>
+              <a class="link-arrow" data-wa="services" data-service="Corte feminino" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/img/bastidores-prancha.webp" width="493" height="820" loading="lazy" alt="Fabíola finalizando mechas com a prancha" />
+              <span class="service-card__num">02</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Escova e finalização</h3>
+              <p>Um acabamento especial para deixar seus cabelos alinhados e com movimento.</p>
+              <a class="link-arrow" data-wa="services" data-service="Escova e finalização" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/img/resultado-liso-brilho.webp" width="492" height="820" loading="lazy" alt="Cabelo escuro, liso e com brilho intenso" />
+              <span class="service-card__num">03</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Hidratação e tratamentos</h3>
+              <p>Cuidados voltados para melhorar a aparência, maciez e o aspecto saudável dos fios.</p>
+              <a class="link-arrow" data-wa="services" data-service="Hidratação e tratamentos" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--wide reveal">
+            <div class="service-card__media">
+              <img src="assets/img/resultado-vermelho.webp" width="498" height="815" loading="lazy" alt="Cliente com coloração vermelha e cachos modelados" />
+              <span class="service-card__num">04</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Coloração e mechas</h3>
+              <p>Técnicas de coloração para renovar o visual e encontrar tons que combinem com você.</p>
+              <a class="link-arrow" data-wa="services" data-service="Coloração e mechas" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--wide reveal">
+            <div class="service-card__media">
+              <img src="assets/img/resultado-ondas-mechas.webp" width="610" height="840" loading="lazy" alt="Ondas modeladas em cabelo com mechas" />
+              <span class="service-card__num">05</span>
+            </div>
+            <div class="service-card__body">
+              <h3>Penteados</h3>
+              <p>Produções para ocasiões especiais, com atenção aos detalhes e ao seu estilo.</p>
+              <a class="link-arrow" data-wa="services" data-service="Penteados" target="_blank" rel="noopener">Consultar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn btn--primary btn--lg" data-wa="services" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Quero conhecer os serviços e agendar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTADOS ===================== -->
+    <section class="section results" id="resultados">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Resultados</p>
+          <h2 class="section-title">Cada cabelo conta uma história. <em>Cada resultado é especial.</em></h2>
+          <p class="section-sub">Confira alguns trabalhos realizados e encontre inspiração para seu próximo momento de transformação.</p>
+        </header>
+
+        <!-- GALERIA — fotos em assets/img/. Tamanhos: g-item--xl (3 linhas), g-item--tall (2 linhas) -->
+        <div class="gallery" id="gallery">
+          <button class="g-item g-item--xl reveal" data-full="assets/img/resultado-loiro-longo.webp" data-caption="Loiro longo e alinhado">
+            <img src="assets/img/resultado-loiro-longo.webp" width="500" height="820" loading="lazy" alt="Cabelo loiro longo, liso e alinhado" />
+            <span class="g-item__label">Loiro longo e alinhado</span>
+          </button>
+          <button class="g-item g-item--tall reveal" data-full="assets/img/resultado-cachos.webp" data-caption="Cachos iluminados">
+            <img src="assets/img/resultado-cachos.webp" width="500" height="820" loading="lazy" alt="Cachos definidos com mechas iluminadas" />
+            <span class="g-item__label">Cachos iluminados</span>
+          </button>
+          <button class="g-item g-item--xl reveal" data-full="assets/img/resultado-loiro-ondas.webp" data-caption="Loiro com ondas">
+            <img src="assets/img/resultado-loiro-ondas.webp" width="500" height="820" loading="lazy" alt="Coloração loira com ondas na finalização" />
+            <span class="g-item__label">Loiro com ondas</span>
+          </button>
+          <button class="g-item g-item--tall reveal" data-full="assets/img/resultado-corte-mechas.webp" data-caption="Corte com mechas">
+            <img src="assets/img/resultado-corte-mechas.webp" width="500" height="820" loading="lazy" alt="Corte em camadas com mechas douradas" />
+            <span class="g-item__label">Corte com mechas</span>
+          </button>
+          <button class="g-item g-item--xl reveal" data-full="assets/img/bastidores-escova.webp" data-caption="Escova">
+            <img src="assets/img/bastidores-escova.webp" width="500" height="820" loading="lazy" alt="Fabíola fazendo escova em cabelo loiro longo" />
+            <span class="g-item__label">Escova</span>
+          </button>
+          <button class="g-item g-item--xl reveal" data-full="assets/img/resultado-vermelho-liso.webp" data-caption="Vermelho intenso">
+            <img src="assets/img/resultado-vermelho-liso.webp" width="500" height="820" loading="lazy" alt="Cabelo liso com coloração vermelha intensa" />
+            <span class="g-item__label">Vermelho intenso</span>
+          </button>
+          <button class="g-item g-item--tall reveal" data-full="assets/img/bastidores-finalizacao.webp" data-caption="Finalização">
+            <img src="assets/img/bastidores-finalizacao.webp" width="500" height="820" loading="lazy" alt="Fabíola finalizando um atendimento no salão" />
+            <span class="g-item__label">Finalização</span>
+          </button>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn btn--primary btn--lg" data-wa="main" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Gostou de algum resultado? Vamos conversar!
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="section features" id="diferenciais">
+      <div class="container">
+        <header class="section-head section-head--light reveal">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 class="section-title">Você merece se sentir bem <em>em cada detalhe.</em></h2>
+          <p class="section-sub">Mais do que realizar procedimentos, meu compromisso é oferecer cuidado, atenção e uma experiência especial para cada cliente.</p>
+        </header>
+
+        <ul class="features__grid">
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Atendimento personalizado</h3>
+            <p>Cada cliente é única, e seu cabelo merece atenção individual.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+            <h3>Cuidado com a saúde dos fios</h3>
+            <p>Procedimentos realizados considerando as necessidades de cada cabelo.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+            <h3>Dedicação em cada detalhe</h3>
+            <p>Atenção desde a conversa inicial até a finalização.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>
+            <h3>Ambiente acolhedor</h3>
+            <p>Um espaço preparado para proporcionar conforto e tranquilidade.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== DEPOIMENTOS ===================== -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Depoimentos</p>
+          <h2 class="section-title">O carinho de quem <em>já passou por aqui.</em></h2>
+          <p class="section-sub">A satisfação das minhas clientes é uma das partes mais especiais do meu trabalho.</p>
+        </header>
+
+        <!-- DEPOIMENTOS — avaliações reais de clientes no Google (texto com ajustes leves de pontuação). -->
+        <p class="reviews-badge reveal">
+          <strong class="reviews-badge__score">5,0</strong>
+          <span class="reviews-badge__stars" role="img" aria-label="Nota 5 de 5"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span>
+          <span class="reviews-badge__count">51 avaliações no Google</span>
+        </p>
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel__track" data-track tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Avaliações de clientes">
+            <figure class="testimonial">
+              <blockquote>“Fui muito bem recebida, o atendimento foi maravilhoso e fiquei super satisfeita com o resultado. Tudo feito com muito carinho, cuidado e profissionalismo. Com certeza voltarei mais vezes!”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">E</span><span><strong>Elaine M.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Atendimento perfeito, profissional de super qualidade. Indico de olhos fechados! Foi minha primeira experiência e já amei.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">J</span><span><strong>Juliana N.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Maravilhoso, pois essa cabeleireira me deu a autoestima de volta. Não largo mais ela. Obrigada, Fabi!”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">C</span><span><strong>Cristineide D.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Excelente profissional, muito carismática, atenciosa, usa produtos de alta qualidade. Super indico!”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">P</span><span><strong>Patricia</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Cabeleireira top, a melhor de Parnamirim. Confio e super indico: atenciosa e um trabalho incrível.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">J</span><span><strong>Jacqueline N.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Melhor salão que Parnamirim poderia ter! Aconchegante: lá você chega triste e sai feliz, alegre com sua beleza renovada e sua autoestima lá em cima.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">D</span><span><strong>Dandara</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Trabalho incrível, uma excelente profissional, sempre entregando resultados. Amei o resultado! Super indico, pois é muito simpática e ama o que faz.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">E</span><span><strong>Evani S.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Maravilhosa! Há anos só faço meu cabelo com ela. Trabalha muito bem.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">A</span><span><strong>Angélica</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Foi maravilhosa: ótimo atendimento, produtos de excelente qualidade e aquele preço que cabe no seu bolso.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">G</span><span><strong>Gleydiane C.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Espaço muito bonito, cabeleireira muito simpática e uma excelente profissional. Preço excelente.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">M</span><span><strong>Maria Andréia D.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Ela tem mãos de fada, trabalha perfeitamente!”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">A</span><span><strong>Ayany D.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>“Minha cabeleireira top das galáxias. Amo o trabalho dela.”</blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">J</span><span><strong>Jeovany L.</strong><small>Avaliação no Google</small></span></figcaption>
+            </figure>
+          </div>
+          <div class="carousel__controls">
+            <button class="carousel__btn" data-prev aria-label="Depoimento anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+            <div class="carousel__dots" data-dots></div>
+            <button class="carousel__btn" data-next aria-label="Próximo depoimento"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="cta-final" id="agendar">
+      <div class="container cta-final__inner reveal">
+        <span class="cta-final__mark" aria-hidden="true">✦</span>
+        <h2 class="cta-final__title">Que tal reservar um momento <em>especial para você?</em></h2>
+        <p class="cta-final__text">Seus cabelos merecem atenção e cuidado. Entre em contato pelo WhatsApp, conheça os serviços e encontre o melhor horário para seu atendimento.</p>
+        <a class="btn btn--light btn--lg" data-wa="main" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Agendar meu horário pelo WhatsApp
+        </a>
+        <p class="cta-final__note">Será um prazer receber você!</p>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section faq" id="contato">
+      <div class="container faq__grid">
+        <header class="faq__head reveal">
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2 class="section-title">Ficou com alguma <em>dúvida?</em></h2>
+          <p class="section-sub">Confira algumas informações importantes antes de agendar seu atendimento.</p>
+          <a class="btn btn--primary" data-wa="main" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Ainda tenho dúvidas? Fale comigo!
+          </a>
+        </header>
+
+        <div class="accordion reveal" data-accordion>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq1" id="faq1-btn">Como faço para agendar um horário?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq1" role="region" aria-labelledby="faq1-btn"><div><p>É simples! Clique em um dos botões de WhatsApp disponíveis no site e envie uma mensagem para consultar os horários.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq2" id="faq2-btn">Preciso agendar com antecedência?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq2" role="region" aria-labelledby="faq2-btn"><div><p>Sim, recomendamos que você entre em contato antecipadamente para consultar a disponibilidade e escolher o melhor horário.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq3" id="faq3-btn">Como saber qual serviço é ideal para meu cabelo?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq3" role="region" aria-labelledby="faq3-btn"><div><p>Você pode conversar diretamente pelo WhatsApp para explicar o que deseja. Assim, podemos entender melhor suas necessidades.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq4" id="faq4-btn">Posso fazer uma mudança de cor no meu cabelo?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq4" role="region" aria-labelledby="faq4-btn"><div><p>Cada cabelo possui características diferentes. O ideal é conversar previamente para avaliar os fios e entender quais procedimentos são adequados.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq5" id="faq5-btn">Onde fica o espaço de atendimento?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq5" role="region" aria-labelledby="faq5-btn"><div><p>Estamos localizados em <span data-config="address"></span>. Entre em contato para receber a localização.</p></div></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-trigger" aria-expanded="false" aria-controls="faq6" id="faq6-btn">Quais são as formas de pagamento?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+            <div class="acc-panel" id="faq6" role="region" aria-labelledby="faq6-btn"><div><p>Entre em contato pelo WhatsApp para consultar as formas de pagamento disponíveis.</p></div></div>
+          </div>
+        </div>
+
+        <div class="faq__cta-mobile">
+          <a class="btn btn--primary btn--lg" data-wa="main" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Ainda tenho dúvidas? Fale comigo!
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="logo logo--light" aria-label="Fabiola K'belos — Espaço da Beleza — início">
+          <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+          <span class="logo__text"><span class="logo__name">Fabiola K'belos</span><span class="logo__tag">Espaço da Beleza</span></span>
+        </a>
+        <p>Beleza, cuidado e atenção em cada detalhe.</p>
+      </div>
+
+      <nav aria-label="Links do rodapé">
+        <h3 class="footer__title">Navegação</h3>
+        <ul class="footer__links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h3 class="footer__title">Contato</h3>
+        <ul class="footer__links footer__contact">
+          <li><a data-wa="main" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</a></li>
+          <li><a data-config="instagram" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> <span data-config="instagramHandle"></span></a></li>
+          <li><a class="footer__addr" data-config="maps" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> <span data-config="address"></span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span data-year></span> FABÍOLA K"BELOS. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float" data-wa="main" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="wa-float__label">Agende pelo WhatsApp</span>
+  </a>
+
+  <!-- Lightbox da galeria -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+    <button class="lightbox__close" data-lb-close aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="Imagem anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" data-lb-next aria-label="Próxima imagem"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+  </div>
+
+  <!-- Ícones (traço minimalista, estilo Lucide) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="logo-mark" viewBox="14 8 56 76" fill="none"><g fill="currentColor"> <path d="M57 17.5C52 10.5 40.5 9 32 15.5C24.5 21.5 23.5 31 25.5 38.5C27 44.5 24 49 20.5 53.5C16.5 58.5 16 65 19.5 70C22 73.5 21 78 16 81.5C24 82.5 31 78.5 32.5 72C33.5 67.5 31 64 32.5 59.5C34 55 38.5 53.5 41 49.5C43 46 42.5 41.5 43.5 37C44.5 31 49 26 53.5 24C55.5 23 57 21 57 17.5Z"/> <path d="M44.5 45.5C47 52 46 57 42.5 62.5C39.5 67.5 39.5 73.5 43.5 79C38 76.5 35 71 36 65C37 59.5 41.5 56.5 42.5 51C43 49 43.5 47 44.5 45.5Z"/> <path d="M57 17.5C61.5 20 63 24.5 62 28.5C58.5 24.5 54.5 23.5 50.5 26C53 21.5 55.5 19.5 57 17.5Z"/> </g> <path d="M61.6 27.6C63 30.5 63 33 63.4 35.2C63.7 37 65.2 38.3 66.8 39.8C67.4 40.4 67.2 41.1 66.3 41.4L64.6 42C65 43 64.8 43.8 64 44.3C64.8 44.9 64.7 45.9 63.9 46.4C64.4 47.3 64.3 48.3 63.6 49.1C62.6 50.2 60.8 50.3 58.6 50.4C56 50.6 54.2 52.3 53.6 55.2C53.1 57.8 53.3 60.6 54.2 63.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01Zm-7.01 15.24h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.13a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.13 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.13a.5.5 0 0 1-.96 0Z"/><path d="M20 3v4M22 5h-4"/></g></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></g></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M10 21v-5.5a2 2 0 0 1 4 0V21"/></g></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95L12 2.5Z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-4M12 8h.01"/></g></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    </defs>
+  </svg>
+
+  <script src="script.js" defer></script>
+  <!-- Efeitos avançados (experimental). Para remover, apague as 4 linhas abaixo. -->
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/SplitText.min.js" defer></script>
+  <script type="module" src="fx.js"></script>
+</body>
+</html>
